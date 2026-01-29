@@ -1,0 +1,81 @@
+/* Add your CSS style definitions to this file */
+body{
+    margin: 0em 4em;
+    background-color: #f9f9f9;
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+article{
+    background-color: #ffffff;
+    width: 100%;
+}
+
+img {
+    height: auto;
+    width: 100%;
+
+}
+h1, blockquote{
+    font-family: 'Roboto Slab';
+}
+
+p, div{
+    font-family: 'Open Sans';
+    font-size: 1rem;
+}
+
+p, #buttons{
+    padding-left: 100px;
+    padding-right: 70px;
+    margin: 3%;
+}
+
+#buttons a {
+    border: solid #ececec;
+    border-radius: 0.5px;
+    font-size: 0.9rem;
+    padding: 20px 30px;
+    color: #ec8295;
+}
+
+#buttons a:hover {
+    background-color: #a9a9ba;
+    color: #9f2042;
+}
+
+#details{
+    text-align: center;
+    color: #a9a9ba;
+    font-size: 1.25rem;
+}
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    color: #9f2042;
+    padding: auto;
+    margin: 0.5em 0em 0em 0em;
+}
+
+blockquote{
+    font-size: 1.25rem;
+    border: solid #ececec 1px;
+    padding: 20px 30px;
+    margin: 1em 10em;
+    background-color: #f9f9f9;
+}
+
+footer{
+    background: #29293a;
+    padding: 10px;
+    margin: 12px;
+}
+
+footer p{
+    color: #ececec;
+}
+
+footer a {
+    color: #9f2042;
+}

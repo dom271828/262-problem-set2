@@ -1,0 +1,183 @@
+
+* {
+   box-sizing: border-box;
+}
+
+body, section, header, div, p, h1, h2, h3, ul, li {
+   margin-left: 0;
+   padding: 0;
+}
+
+section {
+   box-shadow: 0px 0px 10px rgb(0 0 0 / 20%);
+   margin-top: 0px;
+}
+body {
+   font-family: 'Open Sans', sans-serif;
+   background-color: #e4e7eb;
+   font-weight: 300;
+   padding: 40px;
+}
+
+/* column selectors */
+
+h3 {
+   font-size: 24px;
+   padding: 20px;
+   margin: 0px;
+}
+
+.column {
+   display: inline-block;
+   width: 300px;
+   background-color: white;
+   text-align: center;
+}
+
+.column h3 {
+   min-height: 10px;
+}
+
+[class = "column featured"] {
+   background-color: #2F4F4F;
+}
+
+[class = "column featured"] h3, [class = "column featured"] p, [class = "column featured"] ul {
+   color: white;
+}
+
+section div ul li{
+   list-style-type: none;
+   padding: 5%;
+   margin-top: 0px;
+}
+
+.column ul{
+   margin-top: 0px;
+}
+
+li span{
+   font-weight: 700;
+}
+
+
+.column ul li:nth-child(2n) {
+   background-color: rgba(47, 59, 64, 0.35);
+
+}
+section header+div p {
+   background-color: #5BB189;
+   margin: 0px;
+}
+
+section header+div+div p {
+   background-color: #4B0082;
+   margin: 0px;
+   
+}
+
+section header+div+div+div p {
+   background-color: #EC632A;
+   margin: 0px;
+}
+
+section div ul+div, section div p {
+   padding: 30px
+}
+
+.price {
+   font-size: 36px;
+   font-weight: 700;
+}
+
+.price span {
+   font-size: 24px;
+   font-weight: 300;
+}
+
+header {
+   margin: 0px;
+}
+
+h1 { 
+   text-align: center;
+   font-weight: 600;
+   font-size: 42px;
+   padding: 10px 0;
+}
+
+section, #confidence {
+   width: 910px;
+   margin-left: 225px;
+}
+
+.column div a{
+   padding: 20px 38%;
+   background-color: #3A6BA5;
+   border-radius: 5px;  
+   color: white;
+   font-weight: 400;
+   text-decoration: none;
+}
+
+.column div a:hover {
+   background-color: #437CBF;
+   border-radius: 5px;  
+   color: white;
+   font: normal;
+}
+
+/* bottom */
+
+#confidence {
+   background-color: #2F4F4F;
+}
+
+#confidence ul, #confidence h2, #confidence p {
+   color: white;
+}
+
+#confidence h2 {
+   margin-left: 30px;
+   padding-top: 20px;
+   margin-bottom: 0px;
+   font-size: 36px;
+   font-weight: 400;
+}
+
+#confidence p {
+   margin-left: 30px;
+   padding-top: 0px;
+   margin-top: 0px;
+   margin-bottom: 0px;
+   font-weight: 300;
+   font-size: 18px;
+}
+
+#confidence ul{
+   margin-left: 30px;
+   padding-bottom: 30px;
+   margin-top: 10px;
+   font-size: 20px;
+   font-weight: 300;
+}
+
+#confidence a {
+   text-decoration: none;
+   font-style: italic;
+}
+
+#confidence ul li {
+   padding: 0px;
+   margin: 0;
+   padding: 0px 0 20px 40px;
+   list-style: none;
+   background-image: url(/../project2/checkmark.svg);
+   background-repeat: no-repeat;
+   background-position: left top;
+   background-size: 24px;
+}
+
+
+/* add styles here */
+
